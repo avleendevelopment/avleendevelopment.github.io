@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AVLEEN DEVELOPMENT LTD | Residential Construction London</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+html{
+scroll-behavior:smooth;
+}
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+color:#222;
+background:#f4f5f7;
+}
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:rgba(0,0,0,0.8);
+z-index:1000;
+}
+nav{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 20px;
+}
+.logo{
+color:#fff;
+font-size:20px;
+font-weight:bold;
+letter-spacing:1px;
+}
+nav ul{
+list-style:none;
+display:flex;
+gap:28px;
+margin:0;
+padding:0;
+}
+nav ul li a{
+color:#fff;
+text-decoration:none;
+font-size:14px;
+transition:0.3s;
+}
+nav ul li a:hover{
+color:#ffcc00;
+}
+
+section{
+padding:100px 20px;
+}
+.container{
+max-width:1150px;
+margin:auto;
+}
+.section-title{
+text-align:center;
+font-size:34px;
+margin-bottom:20px;
+}
+.section-sub{
+text-align:center;
+max-width:700px;
+margin:0 auto 50px;
+line-height:1.6;
+color:#555;
+}
+
+.hero{
+height:100vh;
+background:url("https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff;
+position:relative;
+}
+.hero:after{
+content:'';
+
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.55);
+}
+.hero-content{
+position:relative;
+max-width:850px;
+padding:20px;
+}
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+.hero p{
+font-size:20px;
+line-height:1.6;
+margin-bottom:30px;
+}
+.btn{
+background:#ffcc00;
+color:#000;
+padding:14px 28px;
+border:none;
+cursor:pointer;
+font-weight:bold;
+transition:0.3s;
+}
+.btn:hover{
+background:#e6b800;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+.card{
+background:#fff;
+padding:30px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-6px);
+}
+.dark{
+background:#111;
+color:#fff;
+}
+.dark .card{
+background:#1c1c1c;
+color:#fff;
+}
+
+.process{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+.step{
+background:#fff;
+padding:30px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+.stat{
+background:#fff;
+padding:30px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+.stat h3{
+font-size:36px;
+margin-bottom:10px;
+color:#ffcc00;
+}
+
+.contact-area{
+text-align:center;
+}
+
+footer{
+background:#111;
+color:#fff;
+text-align:center;
+padding:40px 20px;
+}
+
+.modal{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+display:none;
+align-items:center;
+justify-content:center;
+z-index:2000;
+}
+.modal-box{
+background:#fff;
+padding:40px;
+max-width:500px;
+width:90%;
+position:relative;
+}
+.modal-box input,
+.modal-box textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:1px solid #ccc;
+}
+.close{
+position:absolute;
+top:10px;
+right:15px;
+cursor:pointer;
+font-size:20px;
+}
+.success{
+display:none;
+text-align:center;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:34px;
+}
+.hero p{
+font-size:18px;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<div class="logo">AVLEEN DEVELOPMENT</div>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#why">Why Us</a></li>
+<li><a href="#process">Process</a></li>
+<li><a href="#stats">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Residential Construction Built for London</h1>
+<p>AVLEEN DEVELOPMENT LTD delivers modern residential construction, extensions and structural redevelopment projects designed for long-term performance, regulatory compliance and property value growth.</p>
+
+</div>
+</section>
+
+<section id="about">
+<div class="container">
+<h2 class="section-title">Designed Around Real Urban Needs</h2>
+<p class="section-sub">
+AVLEEN DEVELOPMENT LTD operates from West London and focuses exclusively on residential construction and redevelopment projects. We work with homeowners, landlords and property investors who require reliable delivery and predictable results.
+</p>
+
+<p>
+Our team specialises in urban construction challenges such as limited access sites, planning constraints and structural integration with existing buildings. Every project is evaluated from both engineering and investment perspectives.
+</p>
+
+<p>
+We manage the full lifecycle including planning coordination, structural work, compliance documentation and final completion. Our processes follow current UK Building Regulations and local authority requirements.
+</p>
+
+<p>
+Material selection is based on durability, energy efficiency and long-term maintenance considerations rather than short-term cost reduction.
+</p>
+
+<p>
+Clients receive structured updates, transparent timelines and clearly defined project milestones.
+</p>
+
+<p>
+The goal of every project is simple: deliver a residential asset that performs reliably for years without structural or compliance risks.
+</p>
+
+</div>
+</section>
+
+<section id="services">
+<div class="container">
+<h2 class="section-title">Residential Construction Services</h2>
+<p class="section-sub">
+Our services are structured to support both individual homeowners and small-scale residential development projects across Greater London.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>New Build Housing</h3>
+<p>
+Complete construction of single homes and small residential developments.
+</p>
+<p>
+We coordinate planning support, structural engineering and full project delivery.
+</p>
+<p>
+Each build is designed to meet modern insulation, safety and energy performance standards.
+</p>
+</div>
+
+<div class="card">
+<h3>Extensions & Structural Changes</h3>
+<p>
+Rear extensions, loft conversions and internal structural reconfiguration.
+</p>
+<p>
+All works are engineered to integrate safely with existing structures.
+</p>
+<p>
+Planning approval and building control coordination are included where required.
+</p>
+</div>
+
+<div class="card">
+<h3>Renovation & Modernisation</h3>
+<p>
+Full refurbishment of outdated residential properties.
+</p>
+<p>
+Focus on layout optimisation, insulation upgrades and structural improvement.
+</p>
+<p>
+Suitable for owner-occupiers and buy-to-let property investors.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="why" class="dark">
+<div class="container">
+<h2 class="section-title">What Makes Our Work Different</h2>
+<p class="section-sub">
+Construction decisions affect long-term property value. Our approach focuses on structural integrity, compliance and predictable delivery rather than cosmetic shortcuts.
+</p>
+
+<div class="grid">
+
+<div class="card">
+<h3>Compliance First</h3>
+<p>
+All projects follow current UK Building Regulations and safety standards.
+</p>
+<p>
+Documentation is prepared to support inspections and future property transactions.
+</p>
+</div>
+
+<div class="card">
+<h3>Controlled Project Delivery</h3>
+<p>
+Defined milestones, budget visibility and schedule control reduce uncertainty.
+</p>
+<p>
+Clients always understand the current stage and next steps.
+</p>
+</div>
+
+<div class="card">
+<h3>Long-Term Structural Quality</h3>
+<p>
+Certified materials and proven construction methods ensure durability.
+</p>
+<p>
+The objective is stable performance over decades, not short-term presentation.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="process">
+<div class="container">
+<h2 class="section-title">Our Construction Workflow</h2>
+<p class="section-sub">
+Every project follows a structured process designed to reduce risk, control costs and ensure consistent quality.
+</p>
+
+<div class="process">
+
+<div class="step">
+<h3>Stage 1 – Project Assessment</h3>
+<p>
+Site evaluation, feasibility review and initial scope definition.
+</p>
+<p>
+Planning requirements and budget parameters are established.
+</p>
+</div>
+
+<div class="step">
+<h3>Stage 2 – Build Management</h3>
+<p>
+Coordination of contractors, materials and inspections.
+</p>
+<p>
+Progress monitoring ensures compliance with timeline and standards.
+</p>
+</div>
+
+<div class="step">
+<h3>Stage 3 – Completion & Handover</h3>
+<p>
+Final checks, documentation and quality review.
+</p>
+<p>
+Property delivered ready for occupation or rental use.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="stats">
+<div class="container">
+<h2 class="section-title">Operational Experience</h2>
+<p class="section-sub">
+Our work is focused on practical delivery in the London residential environment.
+</p>
+
+<div class="stats">
+
+<div class="stat">
+<h3>10+</h3>
+<p>Years in residential construction</p>
+</div>
+
+<div class="stat">
+<h3>120+</h3>
+<p>Completed residential projects</p>
+</div>
+
+<div class="stat">
+<h3>100%</h3>
+<p>Building control compliance rate</p>
+</div>
+
+<div class="stat">
+<h3>Greater London</h3>
+<p>Primary operating area</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact-area">
+<div class="container">
+<h2 class="section-title">Discuss Your Project</h2>
+<p class="section-sub">
+Send a short description of your construction or renovation plans and our team will respond via email with initial feedback.
+</p>
+<button class="btn" onclick="openModal()">Open Contact Form</button>
+</div>
+</section>
+
+<div class="modal" id="modal">
+<div class="modal-box">
+<span class="close" onclick="closeModal()">×</span>
+
+<div id="formBlock">
+<h3>Project Enquiry</h3>
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Full Name" required>
+<input type="email" placeholder="Email Address" required>
+<textarea rows="4" placeholder="Project details, location and expected timeline" required></textarea>
+<button class="btn">Send Request</button>
+</form>
+</div>
+
+<div class="success" id="successBlock">
+<h3>Request Submitted</h3>
+<p>Thank you. Our team will review your enquiry and respond via email.</p>
+<button class="btn" onclick="closeModal()">Close</button>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>AVLEEN DEVELOPMENT LTD</p>
+<p>183-189 The Vale, London, W3 7RW, United Kingdom</p>
+<p>Email: main@avleendevelopment.info</p>
+</footer>
+
+<script>
+function openModal(){
+document.getElementById("modal").style.display="flex";
+document.getElementById("formBlock").style.display="block";
+document.getElementById("successBlock").style.display="none";
+}
+function closeModal(){
+document.getElementById("modal").style.display="none";
+}
+function submitForm(e){
+e.preventDefault();
+document.getElementById("formBlock").style.display="none";
+document.getElementById("successBlock").style.display="block";
+}
+</script>
+
+</body>
+</html>
